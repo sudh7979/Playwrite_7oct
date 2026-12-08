@@ -30,6 +30,7 @@ test (`verify sauce learn app`,async({page})=>{
     
     await expect(await page.locator('#login-button')).toBeVisible();
     await page.locator('#login-button').click();
+    await page.waitForTimeout(2000);
     
     //Positive assert
     await expect(await page.getByText('Products')).toBeVisible();

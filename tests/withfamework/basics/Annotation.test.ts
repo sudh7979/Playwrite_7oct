@@ -32,6 +32,6 @@ import { test,Page } from "@playwright/test";
     
       //fixme mark test broken and skip i know test if broken
     test.fixme(`verify fixme test`,async({page})=>{
-    console.log("verify fixme test");
-     
+    console.log("verify fixme sid test");
+      console.log("good");
  });
