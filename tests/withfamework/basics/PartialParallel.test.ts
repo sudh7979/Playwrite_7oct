@@ -17,6 +17,7 @@ test (`verify new test 2=parallel`,async({page})=>{
 });
 test (`verify new test 3=parallel`,async({page})=>{
     console.log('test 3');
+    console.log('verify data');
     
 });
 });
